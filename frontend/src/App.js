@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Eye, EyeOff, LogOut, RefreshCw, Power, Download, User, X, Send, Menu, Home } from 'lucide-react';
 
-const API_URL = 'http://localhost:3001/api';
+const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:3001/api';
 
 export default function WhatsAppBotApp() {
   const [page, setPage] = useState('login');

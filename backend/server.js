@@ -88,7 +88,6 @@ criarTabelas();
 
 const clients = {};
 
-// Fluxo de perguntas
 const fluxoPerguntas = {
   inicio: {
     mensagem: '👋 Olá! Bem-vindo(a) ao Escritório Farias Lima.\nVocê já é nosso cliente?\n1️⃣ Sim, já sou cliente\n2️⃣ Não, é meu primeiro contato\nDigite o número:',
